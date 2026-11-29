@@ -43,6 +43,7 @@ AKTIEN = {              # Name -> Kürzel bei Yahoo Finance
     "SWELL": "SWELL-USD",  # Swell Network (Kurs in USD -> wird umgerechnet)
     "ESE": "ESE-USD",   # eesee (Kurs in USD -> wird umgerechnet)
     "UTK": "bp:UTK",    # xMoney, alter Token UTK (nur aktueller Preis direkt von Bitpanda)
+    "VSN": "bp:VSN",     # Vision (Bitpanda-Token, Kurs direkt von Bitpanda) – im Besitz, liegt in Earn
     "IREN": "IREN",     # IREN Limited (Nasdaq)
     "ALGS": "ALGS",     # Aligos Therapeutics (Nasdaq)
     "BSB": "cg:block-street",  # Block Street (Kurse von CoinGecko) – nur Beobachtung
@@ -50,9 +51,9 @@ AKTIEN = {              # Name -> Kürzel bei Yahoo Finance
     "ARM": "ARM",       # Arm Holdings ADR (Nasdaq) – nur Beobachtung
     "NEO": "NEO-EUR",   # NEO (in Euro) – nur Beobachtung
     "META": "META",     # Meta Platforms (Nasdaq) – nur Beobachtung
-    "ANET": "ANET",     # Arista Networks (NYSE) – nur Beobachtung
-    "AVGO": "AVGO",     # Broadcom (Nasdaq) – nur Beobachtung
-    "TSM": "TSM",       # TSMC ADR (NYSE) – nur Beobachtung
+    "ANET": "ANET",     # Arista Networks (NYSE) – im Besitz
+    "AVGO": "AVGO",     # Broadcom (Nasdaq) – im Besitz
+    "TSM": "TSM",       # TSMC ADR (NYSE) – im Besitz
     "NEOPM": "NEO.TO",  # Neo Performance Materials (Toronto, in CAD) – nur Beobachtung
     "ANT": "ANT",       # Anthropic (Nasdaq, seit 19.11.2026 an der Börse) – nur Beobachtung
 }
