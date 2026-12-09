@@ -9,9 +9,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 43615.80078125
+   "letzter_preis": 46170.6796875
   },
   "SOL": {
    "start_preis": 65.93000030517578,
@@ -21,9 +21,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 54.939998626708984
+   "letzter_preis": 57.13999938964844
   },
   "ETH": {
    "start_preis": 1567.989990234375,
@@ -33,9 +33,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 1318.1500244140625
+   "letzter_preis": 1385.68994140625
   },
   "SPCX": {
    "start_preis": 116.53169872869398,
@@ -45,9 +45,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 124.3420170817011
+   "letzter_preis": 126.65184827252959
   },
   "INSP": {
    "start_preis": 3.338913944120681e-05,
@@ -57,9 +57,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 4.065442695412585e-05
+   "letzter_preis": 3.883078470036456e-05
   },
   "SKL": {
    "start_preis": 0.002656174823641777,
@@ -69,9 +69,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.0021443443838506937
+   "letzter_preis": 0.0021367447916418314
   },
   "NAVX": {
    "start_preis": 0.007026770849095841,
@@ -80,10 +80,10 @@
    "geld": 95.53146405083545,
    "investiert": false,
    "wechsel": 1,
-   "offen": "Verkaufen",
-   "ausgefuehrt_am": "2026-12-08",
-   "letztes_signal": "Verkaufen",
-   "letzter_preis": 0.004094319732152152
+   "offen": "Halten",
+   "ausgefuehrt_am": "2026-12-09",
+   "letztes_signal": "Halten",
+   "letzter_preis": 0.004056573043104037
   },
   "XEM": {
    "start_preis": 0.00033494667150080204,
@@ -93,9 +93,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.00028473976999521255
+   "letzter_preis": 0.00030197680462151766
   },
   "SWELL": {
    "start_preis": 0.0004645218283857812,
@@ -105,9 +105,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.0003875882206579183
+   "letzter_preis": 0.000385518027969987
   },
   "ESE": {
    "start_preis": 0.002947033052429144,
@@ -117,9 +117,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.0025688413609739327
+   "letzter_preis": 0.0024957429286987334
   },
   "UTK": {
    "start_preis": 0.0058,
@@ -129,7 +129,7 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
    "letzter_preis": 0.0058
   },
@@ -141,9 +141,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 12.284669568720998
+   "letzter_preis": 13.116792020756955
   },
   "BSB": {
    "start_preis": 0.061691748468152896,
@@ -153,9 +153,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.05244171634870934
+   "letzter_preis": 0.052547180775804746
   },
   "IFX": {
    "start_preis": 47.209999084472656,
@@ -165,9 +165,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 45.76499938964844
+   "letzter_preis": 46.224998474121094
   },
   "ARM": {
    "start_preis": 138.79117351759598,
@@ -177,9 +177,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 141.18627026928596
+   "letzter_preis": 147.9104173450844
   },
   "NEO": {
    "start_preis": 1.4212051630020142,
@@ -189,21 +189,21 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 1.2902703285217285
+   "letzter_preis": 1.2833061218261719
   },
   "META": {
    "start_preis": 511.43000685723433,
    "start": "2026-11-23",
-   "anteile": 0.0,
-   "geld": 107.6742638116004,
-   "investiert": false,
-   "wechsel": 1,
-   "offen": "Kaufen",
-   "ausgefuehrt_am": "2026-12-08",
-   "letztes_signal": "Kaufen",
-   "letzter_preis": 607.9024807946319
+   "anteile": 0.1784719122481397,
+   "geld": 0.0,
+   "investiert": true,
+   "wechsel": 2,
+   "offen": "Halten",
+   "ausgefuehrt_am": "2026-12-09",
+   "letztes_signal": "Halten",
+   "letzter_preis": 597.7089754228949
   },
   "ANET": {
    "start_preis": 152.85266947304524,
@@ -213,9 +213,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 178.16910816074162
+   "letzter_preis": 178.9905144069666
   },
   "AVGO": {
    "start_preis": 277.59147494022204,
@@ -225,9 +225,9 @@
    "investiert": true,
    "wechsel": 2,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 287.13919757755286
+   "letzter_preis": 290.3960418920764
   },
   "TSM": {
    "start_preis": 290.63163346104227,
@@ -237,9 +237,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 310.69632169385255
+   "letzter_preis": 313.39861550258934
   },
   "NEOPM": {
    "start_preis": 13.201823947382984,
@@ -249,9 +249,9 @@
    "investiert": false,
    "wechsel": 1,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 15.824809169772386
+   "letzter_preis": 16.096477056644222
   },
   "ANT": {
    "start_preis": 81.07703017835333,
@@ -261,9 +261,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 107.47935596376992
+   "letzter_preis": 108.74362287326981
   },
   "ALGS": {
    "start_preis": 2.0595380821501124,
@@ -273,9 +273,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 1.6195518880886295
+   "letzter_preis": 1.7256521345210458
   },
   "VSN": {
    "start_preis": 0.0301,
@@ -285,9 +285,9 @@
    "investiert": true,
    "wechsel": 0,
    "offen": "Halten",
-   "ausgefuehrt_am": "2026-12-08",
+   "ausgefuehrt_am": "2026-12-09",
    "letztes_signal": "Halten",
-   "letzter_preis": 0.0331
+   "letzter_preis": 0.0335
   }
  },
  "historie": [
@@ -1850,6 +1850,150 @@
    "n": "ANT",
    "s": "Halten",
    "p": 107.47935596376992
+  },
+  {
+   "d": "2026-12-09",
+   "n": "BTC",
+   "s": "Halten",
+   "p": 46170.6796875
+  },
+  {
+   "d": "2026-12-09",
+   "n": "SOL",
+   "s": "Halten",
+   "p": 57.13999938964844
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ETH",
+   "s": "Halten",
+   "p": 1385.68994140625
+  },
+  {
+   "d": "2026-12-09",
+   "n": "SPCX",
+   "s": "Halten",
+   "p": 126.65184827252959
+  },
+  {
+   "d": "2026-12-09",
+   "n": "INSP",
+   "s": "Halten",
+   "p": 3.883078470036456e-05
+  },
+  {
+   "d": "2026-12-09",
+   "n": "SKL",
+   "s": "Halten",
+   "p": 0.0021367447916418314
+  },
+  {
+   "d": "2026-12-09",
+   "n": "NAVX",
+   "s": "Halten",
+   "p": 0.004056573043104037
+  },
+  {
+   "d": "2026-12-09",
+   "n": "XEM",
+   "s": "Halten",
+   "p": 0.00030197680462151766
+  },
+  {
+   "d": "2026-12-09",
+   "n": "SWELL",
+   "s": "Halten",
+   "p": 0.000385518027969987
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ESE",
+   "s": "Halten",
+   "p": 0.0024957429286987334
+  },
+  {
+   "d": "2026-12-09",
+   "n": "UTK",
+   "s": "Halten",
+   "p": 0.0058
+  },
+  {
+   "d": "2026-12-09",
+   "n": "VSN",
+   "s": "Halten",
+   "p": 0.0335
+  },
+  {
+   "d": "2026-12-09",
+   "n": "IREN",
+   "s": "Halten",
+   "p": 13.116792020756955
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ALGS",
+   "s": "Halten",
+   "p": 1.7256521345210458
+  },
+  {
+   "d": "2026-12-09",
+   "n": "BSB",
+   "s": "Halten",
+   "p": 0.052547180775804746
+  },
+  {
+   "d": "2026-12-09",
+   "n": "IFX",
+   "s": "Halten",
+   "p": 46.224998474121094
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ARM",
+   "s": "Halten",
+   "p": 147.9104173450844
+  },
+  {
+   "d": "2026-12-09",
+   "n": "NEO",
+   "s": "Halten",
+   "p": 1.2833061218261719
+  },
+  {
+   "d": "2026-12-09",
+   "n": "META",
+   "s": "Halten",
+   "p": 597.7089754228949
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ANET",
+   "s": "Halten",
+   "p": 178.9905144069666
+  },
+  {
+   "d": "2026-12-09",
+   "n": "AVGO",
+   "s": "Halten",
+   "p": 290.3960418920764
+  },
+  {
+   "d": "2026-12-09",
+   "n": "TSM",
+   "s": "Halten",
+   "p": 313.39861550258934
+  },
+  {
+   "d": "2026-12-09",
+   "n": "NEOPM",
+   "s": "Halten",
+   "p": 16.096477056644222
+  },
+  {
+   "d": "2026-12-09",
+   "n": "ANT",
+   "s": "Halten",
+   "p": 108.74362287326981
   }
  ]
 }
